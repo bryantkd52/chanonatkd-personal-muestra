@@ -1,0 +1,315 @@
+{
+  "chanonaflex": [
+    {
+      "titulo": "Pre-Chanonaflex - Estiramiento inicial",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Lunes a sábado",
+      "reps": "Según indicación del video"
+    },
+    {
+      "titulo": "Chanonaflex Desde Propuesta - Nivel 3",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Lunes a sábado",
+      "reps": "Según indicación del video"
+    }
+  ],
+  "isometrico": [
+    {
+      "titulo": "Isométrico Activo - Yop Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Lunes y jueves",
+      "reps": "Según indicación del video"
+    },
+    {
+      "titulo": "Isométrico activo - Ap Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Martes y viernes",
+      "reps": "Según indicación del video"
+    },
+    {
+      "titulo": "Isométrico activo - Dollyo Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Miércoles y sábado",
+      "reps": "Según indicación del video"
+    }
+  ],
+  "pateoTecnico": [
+    {
+      "titulo": "Ap Chagui 3 niveles",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Lunes y jueves",
+      "reps": "5 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Lunes y jueves",
+      "reps": "6 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 14 - Yop Chagui",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Martes y viernes",
+      "reps": "6 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Linea 3 Koryo - Sentadilla y camara",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Martes y viernes",
+      "reps": "5 repeticiones por lado / 2 series"
+    },
+    {
+      "titulo": "Circular - 1",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Miércoles y sábado",
+      "reps": "5 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Balance Ap + Dollyo + Yop",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "Miércoles y sábado",
+      "reps": "4 secuencias por pierna / 2 series"
+    }
+  ],
+  "updated_at": "2026-12-04",
+  "nivel": "Entrenamiento personalizado",
+  "ciclo": "Ejemplo: 1 al 15 de diciembre de 2026",
+  "enfoque_corto": "Flexibilidad, pateo y poomsae",
+  "enfoque": "Ejemplo de objetivos técnicos: aumentar el rango de flexibilidad de 45° a 55° durante el ciclo, medido de la misma manera al inicio y al final; mejorar la alineación de cadera, rodilla y pie de apoyo en el pateo; y terminar cada movimiento de poomsae con postura, dirección y control definidos. Las metas reales se adaptan a tu evaluación inicial.",
+  "chanonaflexDias": "Lunes a sábado",
+  "isometricoDias": "Lunes a sábado",
+  "pateoDias": "Lunes a sábado",
+  "poomsaeDias": "Según la programación diaria",
+  "poomsae": [
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "1 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "1 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "2 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "2 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "3 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "3 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "4 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "4 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "5 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "5 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "7 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "7 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "8 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "8 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "9 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "9 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "10 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "10 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "11 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "11 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "12 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "12 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "14 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "14 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: transiciones y apoyos",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "15 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    },
+    {
+      "titulo": "Poomsae: precisión y cierre del movimiento",
+      "tipo": "video",
+      "url": "#muestra",
+      "dia": "15 de diciembre de 2026",
+      "reps": "2 series",
+      "enfoque": "Cuida la postura, la dirección y el final de cada movimiento."
+    }
+  ],
+  "indicacionesExtras": [
+    "Realiza los movimientos con control y respeta las indicaciones de tu profesor.",
+    "La carga y las correcciones se ajustan a tus necesidades."
+  ],
+  "apuntes": [
+    "Ejemplo de seguimiento: observa la estabilidad del apoyo, la alineación de la cadera y el cierre de cada movimiento.",
+    "Registra los cambios en tu rango de movimiento y coméntalos con tu profesor."
+  ],
+  "notasFinales": [
+    "Cada objetivo se adapta a tu nivel y a tu progreso."
+  ]
+}

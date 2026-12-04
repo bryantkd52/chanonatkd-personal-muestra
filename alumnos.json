@@ -1,0 +1,8 @@
+{
+  "muestra_personal": {
+    "nombre": "Aquí irá tu nombre",
+    "plan": "plan_muestra.json",
+    "plan_activo": "Entrenamiento personalizado",
+    "objetivo_proximo": "Mejora de flexibilidad, pateo y poomsae"
+  }
+}
