@@ -218,7 +218,7 @@ function renderTodayCheck(){
 }
 
 function renderPage(plan, alumno){
-  if(["chanonatkd_system", "sr_jeremias", "evan_mael", "alma_patricia", "patricio_leigh", "daniele_biasetti", "rodrigo_gonzalez", "mtro_mariano_agustina", "karen_sanchez", "ximena_palacios", "omar_azi", "scarlet_arianna", "maria_ponce", "luis_holanda", "rodrigo_jalisco", "benyoced_calzadilla", "leonardo_gonzalez", "leticia_erguera", "diego_pineda"].includes(alumnoId)) return renderRafaDailyPlan(plan, alumno);
+  if(alumnoId === "muestra_personal") return renderRafaDailyPlan(plan, alumno);
   const split = splitPoomsae(plan);
   const extras = getIndicacionesExtras(plan);
   const notas = Array.isArray(plan.notasFinales) ? plan.notasFinales : [];
@@ -247,7 +247,7 @@ function renderPage(plan, alumno){
 
 function renderRafaDailyPlan(plan, alumno){
   const first = new Date(2026, 11, 1), last = new Date(2026, 11, 15);
-  let selected = new Date(); selected.setHours(0,0,0,0);
+  let selected = new Date(); selected.setHours(0,0,0,0); if(selected < first || selected > last) selected = new Date(first);
   const format = d => new Intl.DateTimeFormat('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d);
   const names = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
   const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
