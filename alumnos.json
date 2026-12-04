@@ -3,6 +3,7 @@
     "nombre": "Aquí irá tu nombre",
     "plan": "plan_muestra.json",
     "plan_activo": "Entrenamiento personalizado",
-    "objetivo_proximo": "Mejora de flexibilidad, pateo y poomsae"
+    "objetivo_proximo": "Mejora de flexibilidad, pateo y poomsae",
+    "link_entrenamiento": "https://bryantkd52.github.io/chanonatkd-plan/masterclass/personal/index.html"
   }
 }
